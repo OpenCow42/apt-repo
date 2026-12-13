@@ -16,16 +16,16 @@ Description: AI-native local memory store CLI and daemon
  inspecting, searching, and linking structured local memory documents.
 
 Package: potassium
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
 Maintainer: OpenCow42 <noreply@github.com>
-Installed-Size: 60676
+Installed-Size: 26944
 Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.86.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1)
-Filename: pool/main/p/potassium/potassium_0.1.0_amd64.deb
-Size: 17536742
-MD5sum: 71fce1f30325c8b1deaf81d0a19971cf
-SHA1: 0df4bfb0eafe37240ea423e4310738c726a7f3b7
-SHA256: 1fbbb76a9f53106e737c4940dd59836b60f01ca7c870b077ae31953c6f872a19
+Filename: pool/main/p/potassium/potassium_0.2.0_amd64.deb
+Size: 17659512
+MD5sum: 8567d43d12082b4f20d2e77d21014df4
+SHA1: 20e48bd006dfb0dfede226ea4d231bc783d830d3
+SHA256: 6f8ba721b76a6f1854323e876c1d5c515e915b42aa48c1678d07c0f5e1da56c2
 Section: utils
 Priority: optional
 Description: Infomaniak suite command line client
