@@ -16,19 +16,18 @@ Description: AI-native local memory store CLI and daemon
  inspecting, searching, and linking structured local memory documents.
 
 Package: potassium
-Version: 0.2.0
+Version: 0.3.0
 Architecture: amd64
 Maintainer: OpenCow42 <noreply@github.com>
-Installed-Size: 26944
+Installed-Size: 26984
 Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.86.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1)
-Filename: pool/main/p/potassium/potassium_0.2.0_amd64.deb
-Size: 17659512
-MD5sum: 8567d43d12082b4f20d2e77d21014df4
-SHA1: 20e48bd006dfb0dfede226ea4d231bc783d830d3
-SHA256: 6f8ba721b76a6f1854323e876c1d5c515e915b42aa48c1678d07c0f5e1da56c2
+Filename: pool/main/p/potassium/potassium_0.3.0_amd64.deb
+Size: 17662814
+MD5sum: 4b4fc93756872c2cbe30fa6f611965ba
+SHA1: 315c734033ad7a6ee7df30d504504f43a4de6088
+SHA256: 2fc96cbd1b7e0d3b7c52649d717c33a85daeeb5d9ab2d39c76f42076b0c3fb06
 Section: utils
 Priority: optional
 Description: Infomaniak suite command line client
- Potassium provides the pot command line tool for Infomaniak public APIs,
- including kDrive, kChat, Mail, and URL shortener operations.
+ Potassium provides the pot command line tool for Infomaniak public APIs.
 
