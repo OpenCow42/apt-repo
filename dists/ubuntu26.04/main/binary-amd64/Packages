@@ -1,14 +1,14 @@
 Package: metabrain
-Version: 1.9.0
+Version: 1.10.0
 Architecture: amd64
 Maintainer: OpenCow42 <noreply@github.com>
-Installed-Size: 135496
+Installed-Size: 135500
 Depends: libc6, libstdc++6, libgcc-s1
-Filename: pool/main/m/metabrain/metabrain_1.9.0_amd64.deb
-Size: 40052384
-MD5sum: b6b5e0c8f302cd64db3dc53567cb755f
-SHA1: 0cd122122edf68e21632b16d41bf9624ef370ef1
-SHA256: f5f3d43ffaaf651044230d0722e6b9844587c9455d1e7da0fa476601dddc3ef4
+Filename: pool/main/m/metabrain/metabrain_1.10.0_amd64.deb
+Size: 40038198
+MD5sum: 000276094f3e79836f466b980b6f270b
+SHA1: 024ef39da35e491ba2f32e44817842ecb78d97e4
+SHA256: acf81105158ad3b72f4086a5df2bda34f4aa26685e8f17a9a0f193ce250858c3
 Section: utils
 Priority: optional
 Description: AI-native local memory store CLI and daemon
